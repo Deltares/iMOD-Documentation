@@ -1,0 +1,26 @@
+---
+title: "iMOD Python 1.2.0"
+description: "iMOD Python 1.2.0 is released 🎂"
+author: "Joeri van Engelen"
+date: "2026-12-01"
+image: ../figures/logo/iMOD-python.svg
+---
+
+We are happy to announce the release of iMOD Python 1.2.0 🎉. The focus of this
+release was yet again to further improve the functionality to work with existing
+iMOD5 models, in collaboration with the "Kernteam Transitie NHI" 🤝.
+
+🛠️ This release adds 14 new features and fixes 19 bugs 🛠️, including:
+
+- The ability to set up MetaSWAP sprinkling from points (IPF) with [``imod.msw.SprinklingPoints``](https://deltares.github.io/imod-python/api/generated/msw/imod.msw.SprinklingPoints.html#imod.msw.SprinklingPoints)
+- Using ``LinearRing`` to define barriers (e.g. for a building pit)
+- Support to for [``Modflow6Simulations.regrid_like()``](https://deltares.github.io/imod-python/api/generated/mf6/imod.mf6.Modflow6Simulation.regrid_like.html) from unstructured grids to structured grids.
+- Option ``chunk_layout`` in [``imod.formats.idf.open``](https://deltares.github.io/imod-python/api/generated/io/imod.formats.idf.open.html) for more performant reading of large datasets with many timesteps.
+
+For a full list of changes, please refer to the [changelog](https://deltares.github.io/imod-python/changelog.html).
+
+This doesn't end the work with the NHI collaboration, as we are still working on
+implementing some remaining iMOD5 features, like the support of the ISG files and their rasterization.
+
+Find out how to install iMOD Python 1.2.0 in the [installation
+instructions](https://deltares.github.io/imod-python/installation.html).
