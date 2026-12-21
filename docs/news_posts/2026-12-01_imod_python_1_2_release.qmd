@@ -14,7 +14,7 @@ iMOD5 models, in collaboration with the "Kernteam Transitie NHI" 🤝.
 
 - The ability to set up MetaSWAP sprinkling from points (IPF) with [``imod.msw.SprinklingPoints``](https://deltares.github.io/imod-python/api/generated/msw/imod.msw.SprinklingPoints.html#imod.msw.SprinklingPoints)
 - Using ``LinearRing`` to define barriers (e.g. for a building pit)
-- Support to for [``Modflow6Simulations.regrid_like()``](https://deltares.github.io/imod-python/api/generated/mf6/imod.mf6.Modflow6Simulation.regrid_like.html) from unstructured grids to structured grids.
+- Support for [``Modflow6Simulation.regrid_like()``](https://deltares.github.io/imod-python/api/generated/mf6/imod.mf6.Modflow6Simulation.regrid_like.html) from unstructured grids to structured grids.
 - Option ``chunk_layout`` in [``imod.formats.idf.open``](https://deltares.github.io/imod-python/api/generated/io/imod.formats.idf.open.html) for more performant reading of large datasets with many timesteps.
 
 For a full list of changes, please refer to the [changelog](https://deltares.github.io/imod-python/changelog.html).
